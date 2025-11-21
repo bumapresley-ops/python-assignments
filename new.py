@@ -1,0 +1,23 @@
+names=["presley","nyongbet","buma"]
+print( names[0],"you are invited to my diner party")
+print(names[1],"you are invited to my dinner party")
+print(names[2],"you are invited to my dinner party")
+print("buma")
+names.insert(2,"marc")
+print(names)
+print( names[0],"you are invited to my diner party")
+print(names[1],"you are invited to my dinner party")
+print(names[2],"you are invited to my dinner party")
+print("i found a bigger table so i'm gonna invite more people")
+names.insert(0,"john")
+names.insert(2,"cregny")
+names.insert(5,"kush")
+print(names)
+print( names[0],"you are invited to my diner party")
+print(names[1],"you are invited to my dinner party")
+print(names[2],"you are invited to my dinner party")
+print(names[3],"you are invited to my dinner party")
+print(names[4],"you are invited to my dinner party")
+print(names[5],"you are invited to my dinner party")
+
+
